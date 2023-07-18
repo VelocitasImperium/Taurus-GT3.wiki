@@ -443,3 +443,18 @@ Once this is done, we can connect the shifter, clutch and GX12 connector cables 
 Now you can apply the encoder stickers and knobs using the M4 grub screws, same will be done with funky knobs (M3 grub)
  
 Finally fix the grips with the socket screws (Socket M4x8 and M4x16) (if you already inserted the rear M4x16mm Socket screws just cut a little hole with the exacto knife).
+
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideFinal1.png" width="300">
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideFinal2.png" width="250">
+
+## 9. Troubleshooting
+
+As we haven't (yet) had anyone complain or ask for specific help with this build, this section is empty and will be used for future help.
+
+## 10. Extras
+
+If you want to do some extra customization to your Taurus, like different software, different encoders or anything else that requires you to write your own code, here is everything you need to write your own code.
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideCode1.png" width="600">
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideCode2.png" width="600">
