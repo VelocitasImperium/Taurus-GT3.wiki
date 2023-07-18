@@ -175,3 +175,42 @@ NOTE:It should cost around 110e for two pieces(shipping included), if you get a 
 <br>
 
 NOTE: Be careful with power tools on plastic, due to risk of melting.
+
+## 5. PCB Assembly steps
+In this part of the guide you will need this items:
+
+
+<table>
+  <tr>
+    <th>Items needed:</th>
+    <th>Quantity</th>
+  </tr>
+  <tr>
+    <td>PCB</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Alps 7-way switch</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Rotary Encoder</td>
+    <td>3</td>
+  </tr>
+  <tr>
+    <td>2-Pin Female 90-Deg Connector</td>
+    <td>8</td>
+  </tr>
+  <tr>
+    <td>2 Pin female connector</td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td>3 Pin female connector</td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td>4 Pin female connector</td>
+    <td>1</td>
+  </tr>
+</table>
