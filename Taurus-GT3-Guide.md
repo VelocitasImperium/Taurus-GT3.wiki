@@ -331,7 +331,6 @@ The image below shows an example of a configuration using an Arduino nano.
 
 <img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideFlash5.png" width="600">
 
-<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideFlash6.png" width="600">
 
 It will take about 2 minutes, you can see the RX TX LED flashing during this process, don't disconnect until the Arduino IDE says it's done.
 Now you can proceed without the Arduino Board and plug your Taurus PCB directly to the USB.
@@ -344,3 +343,62 @@ In this section I'll cover the option of using our code, and in the last section
 
 To program the Arduino you will need to upload the provided hex(Taurus V2.hex). I use Simhub because it's based on the AVRDUDE software and comes with a simple GUI, but you can use whatever you like.
 First open simhub(latest version if possible) and go to the arduino page, then click on the blue button that says “Open arduino setup tool”, select your board, serial port and click on the bottom toggle, like in this photo(your port may be different).
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideFlash6.png" width="600">
+
+Then you can press “ADVANCED” and select “Upload hex file to arduino”, select the provided hex file and press upload.
+It will tell you that your upload was successful, otherwise check the error, close anything that might be interfering with the COM port (like the Arduino IDE) and try again.
+
+Now that the programming is complete the buttons should work. We can test these by opening “Game Controllers” from the control panel in windows and selecting “Properties” on the Taurus. On the “Test” tab we can press each of the buttons which should trigger the light to turn red momentarily. Feel free to test all the buttons/features and move to the next step 
+when comfortable.
+
+## 8. Assembly
+
+In this part we will need this parts:
+
+<table>
+  <tr>
+    <th>Items needed:</th>
+    <th>Quantity</th>
+  </tr>
+  <tr>
+    <td>3D printed parts(enclosure)</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>M3 Heat insert</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>M4 Heat insert</td>
+    <td>12</td>
+  </tr>
+  <tr>
+    <td>M4x8 Socket screws</td>
+    <td>??</td>
+  </tr>
+  <tr>
+    <td>M4x10 Countersunk screws</td>
+    <td>8</td>
+  </tr>
+  <tr>
+    <td>M4x18 Brass standoff</td>
+    <td>8</td>
+  </tr>
+  <tr>
+    <td>M3x10 Countersunk screws</td>
+    <td>10</td>
+  </tr>
+  <tr>
+    <td>M3x10 Button screws</td>
+    <td>4</td>
+  </tr>
+  <tr>
+    <td>M3 Spring washers</td>
+    <td>4</td>
+  </tr>
+  <tr>
+    <td>M3 Washers</td>
+    <td>4</td>
+  </tr>
+</table>
