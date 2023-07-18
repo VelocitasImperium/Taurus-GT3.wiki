@@ -87,3 +87,35 @@ As mentioned earlier we use Michelle from SZGDCTech ([michelle@szgdctech.com](ma
 For the PCB I suggest you use JLCPCB and follow these instructions (if you don't understand a step you can ask for help in our Discord).
 
 Upload the gerber file to their website and leave everything default but the stackup has to be the JLC7628 for the best result.
+
+![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcb1.png)
+
+Enable PCB assembly and leave the default options.
+
+![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcb2.png)
+
+<br>
+
+Press <b>Confirm</b>to move to the next page.
+
+<br>
+<b>NOTE</b>: You can leave the default stackup as they already use the JLC7628 as the default, but JLCPCB may change this in the future)
+Upload both the BOM and CPL as shown in the photo to this new page.
+
+<br>
+
+![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcb3.png)
+
+After hitting process BOM & CPL you will get into the list of all the components needed for the build, it is all pre-configured by us, so you will need to hit <b>NEXT</b>.
+
+Once you have confirmed the parts you will have to select the Product description:
+![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcb4.png)
+and you're done, you can finish the order.
+
+Our advice is to use IOSS Fedex International Priority, you will already have paid the customs fees and there will be no unpleasant surprises at the customs office.
+
+NOTE: if some components are out of stock JLCPCB will tell you that a component is missing,this should never happen with our PCB, so contact us by email or Discord.
+
+NOTE:It should cost around 110e for two pieces(shipping included), if you get a much lower price check if you have done everything correctly.
+
+
