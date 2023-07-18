@@ -261,7 +261,8 @@ NOTE: You can use your own pinout, just make sure that the USB standard is respe
 
 Solder the 4 pin wires to the GX12, the side with the notch (on the right) goes out and should be used for reference.
 
-
-
 <img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideGx1.png" width="300">
 <img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideGx2.png" width="300">
+<br>
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideGx3.png" width="300">
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideGx4.png" width="300">
