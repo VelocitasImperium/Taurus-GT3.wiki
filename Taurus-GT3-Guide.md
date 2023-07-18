@@ -38,7 +38,7 @@ With any DIY project we must ensure we are safe at all times to avoid any potent
 ## 3. Bom and parts
 * 3.1 - [Graphics/Adhesives](#3.1-Graphics-Adhesives)
 * 3.2 - [Alcantara Wrap](#3.2-Alcantara-Wrap)
-* 3.3 - [Carbon Fiber/CNC](#3.3-Carbon-Fiber/CNC)
+* 3,3 - [Carbon Fiber/CNC](#3.3-Carbon-Fiber/CNC)
 
 <br>
 The BOM is available [here](https://docs.google.com/spreadsheets/d/1FHKVDJvTqiSSPm0fXGAgw0jcgytXlTn-GmOWtaGsIfA/edit?usp=sharing) and you can make your own copy to tick off parts as you go. 
@@ -68,7 +68,7 @@ Self-adhesive Alcantara Wrap for the grips is the best option here. Try to avoid
 <br>
 <i>Bottom 2 halves</i>: 18x9cm / 7x3.5 in
 
-## 3.3 Carbonfiber/CNC
+## 3,3 Carbonfiber/CNC
 
 You do not necessarily need to order carbon fiber as all the parts *can* be 3D printed, however for wheel bases with 5nm or higher torque we really recommend going down the carbon fiber route as it will be significantly more durable and premium feeling. This will also minimize any flex in the wheel. 
 
