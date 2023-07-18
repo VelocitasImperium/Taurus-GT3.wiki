@@ -404,3 +404,42 @@ In this part we will need this parts:
 </table>
 
 ## 8.1 Rear shell
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideShell1.png" width="600">
+
+Insert the M3 heat inserts from the top, taking utmost care that they are flush with the surface.
+
+## 8.2 Grips
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideGrips1.png" width="200">
+
+Do the same with the grips, as shown in the photo (It has to be done on all three front pieces)
+They are all M4 and are pretty short, so be sure you get the right ones, you can find the required ones in the BOM.
+
+Once you've finished the grips, I recommend assembling them without the front plate to avoid accidental damage, as it's worth sanding them as smooth as possible with 80-120 grit sandpaper.
+TIP: Fit the rear screws now, before you cover the grips with Alcantara. The hole you need to cut to use the Allen wrench will be smaller and less noticeable.
+
+## 8.3 Front plate
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideFrontplate1.png" width="600">
+
+Fix the standoffs onto the countersunk screws (M4x10 to M4x18 standoff)  with good force and a dash of threadlocker and wait a few hours before screwing anything to them, otherwise they will turn on themselves. It’s important that you make sure these are very secure as they will provide the foundation for the rear plate. 
+Now you can screw the buttons and the PCB with the help of the encoder nuts.
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideRearplate1.png" width="600">
+
+Fasten the shifters (M3 Washer + M3 Spring Washer + M3x10 Button Screw) and the clutches M3x10 countersunk screws on the Rear plate
+If you are crimping your own cables for the shifters/clutches, 15cm should be sufficient without causing too many issues with excess cable.
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideRearplate2.png" width="600">
+
+Then join the back plate to the enclosure with M3x10 countersunk screws and fix in position the GX12 connector 
+Be careful not to pinch the clutch cables
+
+##8.4 Final touches
+
+Once this is done, we can connect the shifter, clutch and GX12 connector cables to the PCB, then use M4x10 countersunk screws to join both parts together.
+
+Now you can apply the encoder stickers and knobs using the M4 grub screws, same will be done with funky knobs (M3 grub)
+ 
+Finally fix the grips with the socket screws (Socket M4x8 and M4x16) (if you already inserted the rear M4x16mm Socket screws just cut a little hole with the exacto knife).
