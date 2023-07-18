@@ -97,20 +97,22 @@ Enable PCB assembly and leave the default options.
 
 <br>
 
-Press <b>Confirm</b>to move to the next page.
+Press <b>Confirm</b> to move to the next page.
 
 <br>
 <b>NOTE</b>: You can leave the default stackup as they already use the JLC7628 as the default, but JLCPCB may change this in the future)
 Upload both the BOM and CPL as shown in the photo to this new page.
 
 <br>
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcb3.png" width="600">
 
-![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcb3.png)
 
 After hitting process BOM & CPL you will get into the list of all the components needed for the build, it is all pre-configured by us, so you will need to hit <b>NEXT</b>.
 
 Once you have confirmed the parts you will have to select the Product description:
-![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcb4.png)
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcb4.png" width="600">
+
 
 <br>
 
