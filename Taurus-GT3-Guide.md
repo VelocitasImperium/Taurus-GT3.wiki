@@ -41,7 +41,7 @@ It’s a good idea to order everything before starting so that you don’t miss 
 
 We will now cover some specifics for ordering certain items, such as the Graphics/Adhesives, Alcantara wrap, Carbon Fiber CNC, and the PCB.
 
-Graphics/Adhesives
+## 3.1 Graphics/Adhesives
 The front plate graphics can be made through different methods, depending on your tools, we found the best result is achieved with a combination of adhesive yellow vinyl and printed texts and stickers, cutted with a plotter. You will need to provide the sticker sheet and skin file (found in the Taurus Drive you have access to) to your selected sticker manufacturer and also let them know the dimensions listed below. If you are struggling to find someone to print these for you please message us on discord and we can refer you to a particular seller. Alternatively you can order these through Etsy from us.
 
 Sticker Sheet.PDF dimensions :225.361 X 116.916 mm
