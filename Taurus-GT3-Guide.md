@@ -36,9 +36,9 @@ With any DIY project we must ensure we are safe at all times to avoid any potent
 * Find a comfortable position to avoid back pain later on, this wheel takes quite a while to assemble and it is better to do it comfortably.
 
 ## 3. Bom and parts
-* 3.1 - [Graphics/Adhesives](#31-graphicsadhesives)
-* 3.2 - [Alcantara Wrap](#Parts-3.2-Alcantara-Wrap)
-* 3.3 - [Carbon Fiber/CNC](#Parts-3-3-Carbon-Fibercnc)
+* [Graphics/Adhesives](#31-graphicsadhesives)
+* [Alcantara Wrap](#Parts-3.2-Alcantara-Wrap)
+* [Carbon Fiber/CNC](#Parts-3-3-Carbon-Fibercnc)
 
 <br>
 The BOM is available [here](https://docs.google.com/spreadsheets/d/1FHKVDJvTqiSSPm0fXGAgw0jcgytXlTn-GmOWtaGsIfA/edit?usp=sharing) and you can make your own copy to tick off parts as you go. 
@@ -46,7 +46,7 @@ It’s a good idea to order everything before starting so that you don’t miss 
 
 We will now cover some specifics for ordering certain items, such as the Graphics/Adhesives, Alcantara wrap, Carbon Fiber CNC, and the PCB.
 
-## 3.1. Graphics/Adhesives
+## 3.1 Graphics/Adhesives
 The front plate graphics can be made through different methods, depending on your tools, we found the best result is achieved with a combination of adhesive yellow vinyl and printed texts and stickers, cutted with a plotter. You will need to provide the sticker sheet and skin file (found in the Taurus Drive you have access to) to your selected sticker manufacturer and also let them know the dimensions listed below. If you are struggling to find someone to print these for you please message us on discord and we can refer you to a particular seller. Alternatively you can order these through Etsy from us.
 
 <b>Sticker Sheet.PDF</b> dimensions :225.361 X 116.916 mm
@@ -58,7 +58,7 @@ The front plate graphics can be made through different methods, depending on you
 There is an alternative option for the Encoder Circles if you’d prefer a more premium feel and also have less difficulty removing them later, which is having them UV printed on plexiglass. Note that this is just for the encoder circles, and the other smaller stickers and skin still need to be printed with the plotter.Double sided tape is used to adhere them to the wheel. A good supplier for these is [michelle@szgdctech.com](mailto:michelle@szgdctech.com) (We also recommend to use Michelle for the Carbon Fibre CNC items, so you may be able to bundle shipping through her)
 
 
-## 3.2. Alcantara Wrap
+## 3.2 Alcantara Wrap
 
 Self-adhesive Alcantara Wrap for the grips is the best option here. Try to avoid getting a cheap material (it will look like cardboard just from looking at the listing photos) as it will be difficult with the small details on the grips. We have had success in the past with "Carbins" brand wrap. info@carbins.net can give you more information about buying. They sell by the metre, so the minimum order is 1*1.42m, which is more than enough to make the grips for this project and have plenty left over for other projects 😌
 
@@ -68,7 +68,7 @@ Self-adhesive Alcantara Wrap for the grips is the best option here. Try to avoid
 <br>
 <i>Bottom 2 halves</i>: 18x9cm / 7x3.5 in
 
-## 3-3-Carbon Fiber/CNC
+## 3.3 Carbon Fiber/CNC
 
 You do not necessarily need to order carbon fiber as all the parts *can* be 3D printed, however for wheel bases with 5nm or higher torque we really recommend going down the carbon fiber route as it will be significantly more durable and premium feeling. This will also minimize any flex in the wheel. 
 
