@@ -60,7 +60,9 @@ There is an alternative option for the Encoder Circles if you’d prefer a more 
 
 Self-adhesive Alcantara Wrap for the grips is the best option here. Try to avoid getting a cheap material (it will look like cardboard just from looking at the listing photos) as it will be difficult with the small details on the grips. We have had success in the past with "Carbins" brand wrap. info@carbins.net can give you more information about buying. They sell by the metre, so the minimum order is 1*1.42m, which is more than enough to make the grips for this project and have plenty left over for other projects 😌
 
-Suggested alcantara/suede cutouts : 
-Top 4 halves : 25x12cm / 10x5 in
-Bottom 2 halves: 18x9cm / 7x3.5 in
+<i>Suggested alcantara/suede cutouts : </i>
+<br>
+<i>Top 4 halves<i/>: 25x12cm / 10x5 in
+<br>
+<i>Bottom 2 halves</i>: 18x9cm / 7x3.5 in
 
