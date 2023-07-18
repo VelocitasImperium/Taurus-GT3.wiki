@@ -39,6 +39,7 @@ With any DIY project we must ensure we are safe at all times to avoid any potent
 * [Graphics/Adhesives](#31-graphicsadhesives)
 * [Alcantara Wrap](#32-alcantara-wrap)
 * [Carbon Fiber/CNC](#33-carbon-fibercnc)
+* [PCB Order](#34-pcb-order)
 
 <br>
 The BOM is available [here](https://docs.google.com/spreadsheets/d/1FHKVDJvTqiSSPm0fXGAgw0jcgytXlTn-GmOWtaGsIfA/edit?usp=sharing) and you can make your own copy to tick off parts as you go. 
