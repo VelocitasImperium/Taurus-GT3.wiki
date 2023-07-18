@@ -36,7 +36,7 @@ With any DIY project we must ensure we are safe at all times to avoid any potent
 * Find a comfortable position to avoid back pain later on, this wheel takes quite a while to assemble and it is better to do it comfortably.
 
 ## 3. Bom and parts
-* 3.1 - [Graphics/Adhesives](#3.1-Graphics/Adhesives)
+* 3.1 - [Graphics/Adhesives](#3.1-Graphics-Adhesives)
 * 3.2 - [Alcantara Wrap](#3.2-Alcantara-Wrap)
 * 3.3 - [Carbon Fiber/CNC](#3.3-Carbon Fiber/CNC)
 The BOM is available [here](https://docs.google.com/spreadsheets/d/1FHKVDJvTqiSSPm0fXGAgw0jcgytXlTn-GmOWtaGsIfA/edit?usp=sharing) and you can make your own copy to tick off parts as you go. 
