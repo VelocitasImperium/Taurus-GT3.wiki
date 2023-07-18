@@ -17,4 +17,3 @@ Files are intended only for personal use, not commercial or for resale</b>
 * 9 Troubleshooting
 * 10 Extras
 
-[ChildPage][Introduction](https://github.com/VelocitasImperium/Taurus-GT3/wiki/Introduction)(ChildPage)
