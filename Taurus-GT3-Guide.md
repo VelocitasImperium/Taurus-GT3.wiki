@@ -7,7 +7,7 @@
 Files are intended only for personal use, not commercial or for resale</b>
 <b> Contents</b> 
 * 1 [[Introduction]]
-* 2 Safety Notes
+* 2 [[Safety Notes]]
 * 3 BOM and ordering parts
 * 4 Preparing 3D Printed Parts
 * 5 PCB Assembly first steps
