@@ -81,3 +81,8 @@ Twill Matte Carbon Fiber
 2x Clutch Paddles 4mm
 
 As mentioned earlier we use Michelle from SZGDCTech ([michelle@szgdctech.com](mailto:michelle@szgdctech.com)) for our parts and have found her reliable and good quality.
+
+## 3.4 PCB Order
+For the PCB I suggest you use JLCPCB and follow these instructions (if you don't understand a step you can ask for help in our Discord).
+
+Upload the gerber file to their website and leave everything default but the stackup has to be the JLC7628 for the best result.
