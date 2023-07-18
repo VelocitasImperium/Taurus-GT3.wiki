@@ -13,8 +13,8 @@ Files are intended only for personal use, not commercial or for resale</b>
 
 
 * 1 - [Introduction](#1-introduction)
-* 2 - [Safety notes](#2-Safety-notes)
-* 3 - [BOM and parts](#3-Bom-and-parts)
+* 2 - [Safety notes](#2-safety-notes)
+* 3 - [BOM and parts](#3-bom-and-parts)
 * 4 Preparing 3D Printed Parts
 * 5 PCB Assembly first steps
 * 6 Clutch/Shifter Guide links
