@@ -272,7 +272,7 @@ Strip off 1cm of the black insulation and 4 to 5mm of the internal wires, then s
 
 <b>Note</b>: If the cable has different colors, you’ll have to use a tester to make sure to respect the usb pinout
 
-## 12mm Buttons
+## 5.3 12mm Buttons
 
 Solder a 2-pin cable to each, cable orientation is not important, the use of heat shrink tubing is also recommended, otherwise a dab of glue between the contacts will do.
 
@@ -288,3 +288,54 @@ The one shown in the photo is made by [JLCPCB](https://jlcpcb.com/) in Nylon mat
 
 You should already have all the parts for these as they are specified in the BOM, however these are actually 2 separate Velocitas Imperium projects so I will link their assembly guides here. They can also be use on any other VI project wheels:
 [Shifter Link](https://www.printables.com/model/372871-magnetic-shifter) & [Clutch Link](https://www.printables.com/model/372151-magnetic-clutch)
+
+## 7. Flashing and Programming the PCB (deprecated, will be updated ASAP)
+
+Before finalizing the assembly we want to make sure the buttons work, so we will start by explaining the process for flashing the bootloader. Unlike some other projects, the Arduino board we had you order in the BOM is simply there to flash the chip on the PCB itself and will be removed later. Before starting these steps it is recommended you remove any other arduino devices you may have plugged into your PC and close any programs that may be using/interfering such as SimHub or Cura. 
+
+## 7.1 Flashing bootloader - Arduino IDE
+
+For the sake of simplicity, I'll color code in green when I'm talking about your programmer, aka the Arduino board (like pro micro or nano), and in yellow when I'm talking about the <mark>Taurus</mark> PCB.
+
+Flashing the bootloader is mandatory as they come without one, unlike the regular boards you can buy online.
+You will need another Arduino for this process (or you can use whatever tools you like, but they are not covered in this guide, I use another Arduino as it's pretty common to have a spare), atmega328p(nano) or 32u4(micro) based boards are the same, you can follow the official guide on the Arduino website or you can read on below, but this is just a summary of the Arduino guide.
+
+You can start by uploading the ISP sketch to your Arduino board as shown in the picture:
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideFlash1.png" width="600">
+
+Then you need to connect your Arduino board to the Taurus PCB, you need to connect the 5V, GND, MISO, MOSI, SCK, D10 pin to the corresponding pins on the Taurus PCB, D10 goes to RESET.
+You can follow the silkscreen on the Taurus PCB as it's self-explanatory.
+NOTE: If you are having trouble flashing the bootloader, you may have accidentally connected the RESET pin of your Arduino board to the Taurus PCB, the RESET pin on the Arduino board is not needed in this procedure, you will need to use the D10 pin instead.
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideFlash2.png" width="600">
+
+You can use this table to understand which pins are MISO, MOSI and SCK on your Arduino board:
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideFlash3.png" width="600">
+
+Note:you can use this table with your Pro micro following the Leonardo pinout, or the UNO if you’re using an arduino Nano
+
+Here is an example if you’re using a Pro micro as programmer
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideFlash4.png" width="600">
+
+Once you have completed the wiring you can plug the Arduino board into your PC, if you have done everything correctly you will notice that the PWR LED on the Taurus PCB is ON, now you can burn the bootloader:
+
+Select the Arduino Micro on the “Board:” section. 
+Now you have two options depending on your Arduino (Programmer Board)
+Select the Arduino as ISP(Atmega32u4) option on the “Programmer:” section if you have an arduino board based on that MCU (Such as the Micro/Pro Micro)
+Select the Arduino as ISP option on the “Programmer:” section for the other boards based on the Atmega328p(such as Arduino nano) 
+
+The image below shows an example of a configuration using an Arduino nano.
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideFlash5.png" width="600">
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideFlash6.png" width="600">
+
+It will take about 2 minutes, you can see the RX TX LED flashing during this process, don't disconnect until the Arduino IDE says it's done.
+Now you can proceed without the Arduino Board and plug your Taurus PCB directly to the USB.
+
+NOTE: If it gives an error, check your connection and that the IDE configuration is correct.
+
+
