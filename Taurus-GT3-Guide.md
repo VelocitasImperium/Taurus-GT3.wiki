@@ -220,9 +220,12 @@ In this part of the guide you will need this items:
 
 ## 5.1 PCB soldering
 Solder the encoders and Alps 7-way switches to the front where the smd components are and the connectors to the other side, and solder the 2x3 pin header on the pcb, it will be needed to flash the PCB then you can desolder it.
-![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcbSoldering1.png)
-![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcbSoldering2.png)
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcbSoldering1.png" width="600">
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcbSoldering2.png" width="600">
 <br>
+
 NOTE: The PCB may be slightly different, so refer to what is written on the PCB.
 
 TIP: Clean the board after finishing as some types of flux or solder with flux may be corrosive.
