@@ -1,5 +1,5 @@
-![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/TaurusGt3-GuideFront.png)
 
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/TaurusGt3-GuideFront.png" width="600">
 <br>
 <hr>
 
@@ -88,11 +88,12 @@ For the PCB I suggest you use JLCPCB and follow these instructions (if you don't
 
 Upload the gerber file to their website and leave everything default but the stackup has to be the <b>JLC7628</b> for the best result.
 
-![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcb1.png)
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcb1.png" width="600">
 
 Enable PCB assembly and leave the default options.
 
-![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcb2.png)
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcb2.png" width="600">
 
 <br>
 
