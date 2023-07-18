@@ -15,7 +15,7 @@ Files are intended only for personal use, not commercial or for resale</b>
 * 1 - [Introduction](#1-introduction)
 * 2 - [Safety notes](#2-safety-notes)
 * 3 - [BOM and parts](#3-bom-and-parts)
-* 4 Preparing 3D Printed Parts
+* 4 - [Preparing 3D Printed parts](#4-preparing-3d-printed-parts)
 * 5 PCB Assembly first steps
 * 6 Clutch/Shifter Guide links
 * 7 Flashing and Programming the PCB
@@ -123,3 +123,55 @@ NOTE:It should cost around 110e for two pieces(shipping included), if you get a 
 
 
 ## 4. Preparing 3D Printed parts
+
+<table>
+  <tr>
+    <th>File Name</th>
+    <th>Layer Height</th>
+    <th>Infill</th>
+    <th>Supports</th>
+    <th>Est. print time</th>
+    <th>Extra notes</th>
+
+  </tr>
+  <tr>
+    <td>Backshell</td>
+    <td>0,2</td>
+    <td>60%</td>
+    <td>Yes</td>
+    <td>15H</td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td>Shifter Mainbody</td>
+    <td>0,16</td>
+    <td>60%</td>
+    <td>Yes</td>
+    <td>1,30H</td>
+    <td> </td>
+  </tr><tr>
+    <td>Shifter Lever</td>
+    <td>0,20</td>
+    <td>60%</td>
+    <td>Yes</td>
+    <td>30m</td>
+    <td>Print on the larger side </td>
+  </tr><tr>
+    <td>Grips</td>
+    <td>0,20/0,24</td>
+    <td>60%</td>
+    <td>Yes</td>
+    <td>5,30H Front <br> 4,30H Rear <br> 3,30H + 2,30H Bottom</td>
+    <td> Print closer to the plate <br> to prevent warping </td>
+  </tr>
+</table>
+
+## 4.1 Postprocessing
+* For a better finish, sanding and painting are suggested, the necessary steps are as follows:
+* Spray filler primer
+* Dry sanding from 200 up to 600 grit
+* Wet sanding from 800 to 1000 grit
+
+<br>
+
+NOTE: Be careful with power tools on plastic, due to risk of melting.
