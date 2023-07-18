@@ -47,9 +47,9 @@ We will now cover some specifics for ordering certain items, such as the Graphic
 ## 3.1. Graphics/Adhesives
 The front plate graphics can be made through different methods, depending on your tools, we found the best result is achieved with a combination of adhesive yellow vinyl and printed texts and stickers, cutted with a plotter. You will need to provide the sticker sheet and skin file (found in the Taurus Drive you have access to) to your selected sticker manufacturer and also let them know the dimensions listed below. If you are struggling to find someone to print these for you please message us on discord and we can refer you to a particular seller. Alternatively you can order these through Etsy from us.
 
-<b>Sticker Sheet.PDF dimensions :225.361 X 116.916 mm</b>
+<b>Sticker Sheet.PDF</b> dimensions :225.361 X 116.916 mm
 <br>
-<b>Taurus V2 GT3 Skin.SVG dimensions : 192.091 x 140.949 mm</b>
+<b>Taurus V2 GT3 Skin.SVG</b> dimensions : 192.091 x 140.949 mm
 
 
 <b>***Encoder Circles</b>
