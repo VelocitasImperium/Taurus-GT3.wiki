@@ -2,8 +2,5 @@
 
 <br>
 <hr>
-**Copyright by VELOCITAS IMPERIUM - All rights reserved
-**
-
-**Files are intended only for personal use, not commercial or for resale
-**
+Copyright by VELOCITAS IMPERIUM - All rights reserved
+Files are intended only for personal use, not commercial or for resale
