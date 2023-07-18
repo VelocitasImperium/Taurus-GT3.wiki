@@ -86,7 +86,7 @@ As mentioned earlier we use Michelle from SZGDCTech ([michelle@szgdctech.com](ma
 ## 3.4 PCB Order
 For the PCB I suggest you use JLCPCB and follow these instructions (if you don't understand a step you can ask for help in our Discord).
 
-Upload the gerber file to their website and leave everything default but the stackup has to be the JLC7628 for the best result.
+Upload the gerber file to their website and leave everything default but the stackup has to be the <b>JLC7628</b> for the best result.
 
 ![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcb1.png)
 
@@ -122,3 +122,4 @@ NOTE: if some components are out of stock JLCPCB will tell you that a component 
 NOTE:It should cost around 110e for two pieces(shipping included), if you get a much lower price check if you have done everything correctly.
 
 
+## 4. Preparing 3D Printed parts
