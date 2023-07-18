@@ -266,3 +266,25 @@ Solder the 4 pin wires to the GX12, the side with the notch (on the right) goes 
 <br>
 <img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideGx3.png" width="300">
 <img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideGx4.png" width="300">
+
+Using the previous reference it is now time to solder the cable, before you start cutting and soldering make sure the cable is thick enough for the connector, otherwise use heat shrink on the last section to increase the diameter.
+Strip off 1cm of the black insulation and 4 to 5mm of the internal wires, then solder the USB cable to the GX12 male connector with the notch facing up, before closing the connector, put some hot glue in the middle of the cables.
+
+<b>Note</b>: If the cable has different colors, you’ll have to use a tester to make sure to respect the usb pinout
+
+## 12mm Buttons
+
+Solder a 2-pin cable to each, cable orientation is not important, the use of heat shrink tubing is also recommended, otherwise a dab of glue between the contacts will do.
+
+Keep the cables short, it will be easier to close the rear, after you plug the connector you will not touch them later.
+
+## 6. Clutch/Shifter Links
+
+<img src="https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideShifter1.png" width="600">
+
+
+The one shown in the photo is made by [JLCPCB](https://jlcpcb.com/) in Nylon material (SLS).
+
+
+You should already have all the parts for these as they are specified in the BOM, however these are actually 2 separate Velocitas Imperium projects so I will link their assembly guides here. They can also be use on any other VI project wheels:
+[Shifter Link](https://www.printables.com/model/372871-magnetic-shifter) & [Clutch Link](https://www.printables.com/model/372151-magnetic-clutch)
