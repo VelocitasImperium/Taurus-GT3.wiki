@@ -214,3 +214,39 @@ In this part of the guide you will need this items:
     <td>1</td>
   </tr>
 </table>
+
+## 5.1 PCB soldering
+Solder the encoders and Alps 7-way switches to the front where the smd components are and the connectors to the other side, and solder the 2x3 pin header on the pcb, it will be needed to flash the PCB then you can desolder it.
+![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcbSoldering1.png)
+![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcbSoldering2.png)
+<br>
+NOTE: The PCB may be slightly different, so refer to what is written on the PCB.
+
+TIP: Clean the board after finishing as some types of flux or solder with flux may be corrosive.
+
+## 5.2 12mm connector
+In this part we will need this parts:
+
+<table>
+  <tr>
+    <th>Items needed:</th>
+    <th>Quantity</th>
+  </tr>
+  <tr>
+    <td>Coiled USB cable</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>12mm connector male/female</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Heatshrink</td>
+    <td>Optional</td>
+  </tr>
+</table>
+In this section we're going to suggest that you use our connector pinout, we prefer to have the data lines in the furthest position from each other, also following this pinout will ensure compatibility with our past and future steering wheels.
+
+![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideUSB1.png)
+
+<i><b>NOTE</b>: You can use your own pinout, just make sure that the USB standard is respected at the end of the USB A connector (you can check this by checking the continuity from the USB A male connector to the one on the PCB).</i>
