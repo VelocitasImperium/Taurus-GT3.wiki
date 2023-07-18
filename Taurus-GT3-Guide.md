@@ -16,12 +16,12 @@ Files are intended only for personal use, not commercial or for resale</b>
 * 2 - [Safety notes](#2-safety-notes)
 * 3 - [BOM and parts](#3-bom-and-parts)
 * 4 - [Preparing 3D Printed parts](#4-preparing-3d-printed-parts)
-* 5 PCB Assembly first steps
-* 6 Clutch/Shifter Guide links
-* 7 Flashing and Programming the PCB
-* 8 Assembly 
-* 9 Troubleshooting
-* 10 Extras
+* 5 - [PCB Assembly steps](#5-pcb-assembly-steps)
+* 6 - [Clutch/Shifter links](#6-clutchshifter-links)
+* 7 - [Flashing and programming the PCB(Deprecated)](#7-flashing-and-programming-the-pcb-deprecated-will-be-updated-asap)
+* 8 - [Assembly](#8-assembly)
+* 9 - [Troubleshooting](#9-troubleshooting)
+* 10 - [Extras](#10-extras)
 
 ## 1. Introduction
 
