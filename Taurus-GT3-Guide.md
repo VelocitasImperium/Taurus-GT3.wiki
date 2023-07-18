@@ -402,3 +402,5 @@ In this part we will need this parts:
     <td>4</td>
   </tr>
 </table>
+
+## 8.1 Rear shell
