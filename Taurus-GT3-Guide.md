@@ -38,7 +38,7 @@ With any DIY project we must ensure we are safe at all times to avoid any potent
 ## 3. Bom and parts
 * 3.1 - [Graphics/Adhesives](#3.1-Graphics-Adhesives)
 * 3.2 - [Alcantara Wrap](#3.2-Alcantara-Wrap)
-* 3.3 - [Carbon Fiber/CNC](#3-3-Carbon-Fiber/CNC)
+* 3.3 - [Carbon Fiber/CNC](#3-3-Carbon-Fibercnc)
 
 <br>
 The BOM is available [here](https://docs.google.com/spreadsheets/d/1FHKVDJvTqiSSPm0fXGAgw0jcgytXlTn-GmOWtaGsIfA/edit?usp=sharing) and you can make your own copy to tick off parts as you go. 
