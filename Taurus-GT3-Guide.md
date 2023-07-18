@@ -51,7 +51,7 @@ Sticker Sheet.PDF dimensions :225.361 X 116.916 mm
 Taurus V2 GT3 Skin.SVG dimensions : 192.091 x 140.949 mm
 
 
-***Encoder Circles
+<b>***Encoder Circles</b>
 There is an alternative option for the Encoder Circles if you’d prefer a more premium feel and also have less difficulty removing them later, which is having them UV printed on plexiglass. Note that this is just for the encoder circles, and the other smaller stickers and skin still need to be printed with the plotter.Double sided tape is used to adhere them to the wheel. A good supplier for these is [michelle@szgdctech.com](mailto:michelle@szgdctech.com) (We also recommend to use Michelle for the Carbon Fibre CNC items, so you may be able to bundle shipping through her)
 
 
