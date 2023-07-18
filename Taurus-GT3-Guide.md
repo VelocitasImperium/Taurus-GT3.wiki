@@ -68,7 +68,7 @@ Self-adhesive Alcantara Wrap for the grips is the best option here. Try to avoid
 <br>
 <i>Bottom 2 halves</i>: 18x9cm / 7x3.5 in
 
-## 3-3 Carbonfiber/CNC
+## 3-3-Carbon-Fibercnc
 
 You do not necessarily need to order carbon fiber as all the parts *can* be 3D printed, however for wheel bases with 5nm or higher torque we really recommend going down the carbon fiber route as it will be significantly more durable and premium feeling. This will also minimize any flex in the wheel. 
 
