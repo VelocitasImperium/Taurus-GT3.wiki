@@ -36,6 +36,9 @@ With any DIY project we must ensure we are safe at all times to avoid any potent
 * Find a comfortable position to avoid back pain later on, this wheel takes quite a while to assemble and it is better to do it comfortably.
 
 ## 3. Bom and parts
+* 3.1 - [Graphics/Adhesives](#3.1-Graphics/Adhesives)
+* 3.2 - [Alcantara Wrap](#3.2-Alcantara-Wrap)
+* 3.3 - [Carbon Fiber/CNC](#3.3-Carbon Fiber/CNC)
 The BOM is available [here](https://docs.google.com/spreadsheets/d/1FHKVDJvTqiSSPm0fXGAgw0jcgytXlTn-GmOWtaGsIfA/edit?usp=sharing) and you can make your own copy to tick off parts as you go. 
 It’s a good idea to order everything before starting so that you don’t miss anything or end up with incorrect parts. The BOM also contains some useful tips on what parts to order and recommendations, as well as some recommended tools for the job! We have intentionally left some flexibility with the parts (eg: switches from either AliExpress or Mouser) so you can make the decision on how much you’d like to spend. In general, the extra money does reflect extra quality but if you think you can get a great deal somewhere else, go for it! That’s the benefit of DIY 🙂 *Velocitas Imperium are not endorsing any of these parts, just making helpful suggestions if you are struggling to source the parts yourself*
 
