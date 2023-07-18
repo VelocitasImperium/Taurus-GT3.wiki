@@ -12,9 +12,9 @@ Files are intended only for personal use, not commercial or for resale</b>
 
 
 
-* 1 - [Introduction](#introduction)
-* 2 - [Safety notes](#Safety-notes)
-* 3 - [BOM and parts](#Bom-and-parts)
+* 1 - [Introduction](#1-introduction)
+* 2 - [Safety notes](#2-Safety-notes)
+* 3 - [BOM and parts](#3-Bom-and-parts)
 * 4 Preparing 3D Printed Parts
 * 5 PCB Assembly first steps
 * 6 Clutch/Shifter Guide links
@@ -23,20 +23,101 @@ Files are intended only for personal use, not commercial or for resale</b>
 * 9 Troubleshooting
 * 10 Extras
 
-## Introduction
+## 1. Introduction
 
 We hope you find the order and assembly process smooth, and a reminder that we are always available to help through the [Discord](https://discord.gg/2UTqXsEPvk). Simply post your questions in the #diy-and-simgear channel and one of our staff (or helpful members) will try to assist. This guide covers all the necessary information to assemble your wheel, as well as links to the required shifters and clutches. Without further ado, let’s begin.
 
 
-## Safety notes
+## 2. Safety notes
 With any DIY project we must ensure we are safe at all times to avoid any potential injury or damage. Our recommendations are the following:
 *  Always wear safety glasses, particularly when performing steps such as sanding the 3D print 
 * Ensure any soldering is done in a well ventilated area, using a fan to pull away dangerous fumes if possible 
 * Wear gloves to avoid later contamination when soldering with leaded solder. 
 * Find a comfortable position to avoid back pain later on, this wheel takes quite a while to assemble and it is better to do it comfortably.
 
-## Bom and parts
+## 3. Bom and parts
 The BOM is available [here](https://docs.google.com/spreadsheets/d/1FHKVDJvTqiSSPm0fXGAgw0jcgytXlTn-GmOWtaGsIfA/edit?usp=sharing) and you can make your own copy to tick off parts as you go. 
 It’s a good idea to order everything before starting so that you don’t miss anything or end up with incorrect parts. The BOM also contains some useful tips on what parts to order and recommendations, as well as some recommended tools for the job! We have intentionally left some flexibility with the parts (eg: switches from either AliExpress or Mouser) so you can make the decision on how much you’d like to spend. In general, the extra money does reflect extra quality but if you think you can get a great deal somewhere else, go for it! That’s the benefit of DIY 🙂 *Velocitas Imperium are not endorsing any of these parts, just making helpful suggestions if you are struggling to source the parts yourself*
 
 We will now cover some specifics for ordering certain items, such as the Graphics/Adhesives, Alcantara wrap, Carbon Fiber CNC, and the PCB.
+
+Graphics/Adhesives
+The front plate graphics can be made through different methods, depending on your tools, we found the best result is achieved with a combination of adhesive yellow vinyl and printed texts and stickers, cutted with a plotter. You will need to provide the sticker sheet and skin file (found in the Taurus Drive you have access to) to your selected sticker manufacturer and also let them know the dimensions listed below. If you are struggling to find someone to print these for you please message us on discord and we can refer you to a particular seller. Alternatively you can order these through Etsy from us.
+
+Sticker Sheet.PDF dimensions :225.361 X 116.916 mm
+Taurus V2 GT3 Skin.SVG dimensions : 192.091 x 140.949 mm
+
+
+
+
+
+
+
+
+***Encoder Circles
+There is an alternative option for the Encoder Circles if you’d prefer a more premium feel and also have less difficulty removing them later, which is having them UV printed on plexiglass. Note that this is just for the encoder circles, and the other smaller stickers and skin still need to be printed with the plotter.Double sided tape is used to adhere them to the wheel. A good supplier for these is [michelle@szgdctech.com](mailto:michelle@szgdctech.com) (We also recommend to use Michelle for the Carbon Fibre CNC items, so you may be able to bundle shipping through her)
+Alcantara Wrap
+
+Self-adhesive Alcantara Wrap for the grips is the best option here. Try to avoid getting a cheap material (it will look like cardboard just from looking at the listing photos) as it will be difficult with the small details on the grips. We have had success in the past with "Carbins" brand wrap. info@carbins.net can give you more information about buying. They sell by the metre, so the minimum order is 1*1.42m, which is more than enough to make the grips for this project and have plenty left over for other projects 😌
+
+Suggested alcantara/suede cutouts : 
+Top 4 halves : 25x12cm / 10x5 in
+Bottom 2 halves: 18x9cm / 7x3.5 in
+Carbon Fiber/CNC
+
+You do not necessarily need to order carbon fiber as all the parts *can* be 3D printed, however for wheel bases with 5nm or higher torque we really recommend going down the carbon fiber route as it will be significantly more durable and premium feeling. This will also minimize any flex in the wheel. 
+
+There are 4 files you need to provide to your chosen Carbon Fiber CNC manufacturer which are found in the CNC>CF files on the drive. 
+Specify the following: 
+Twill Matte Carbon Fiber
+1x Front Plate 4mm
+1x Rear Plate 3mm
+2x Shifter Paddles 4mm
+2x Clutch Paddles 4mm
+
+As mentioned earlier we use Michelle from SZGDCTech ([michelle@szgdctech.com](mailto:michelle@szgdctech.com)) for our parts and have found her reliable and good quality. 
+
+
+
+
+
+
+
+
+
+
+
+
+PCB Order
+For the PCB I suggest you use JLCPCB and follow these instructions (if you don't understand a step you can ask for help in our Discord).
+
+Upload the gerber file to their website and leave everything default but the stackup has to be the JLC7628 for the best result.
+
+
+
+Enable PCB assembly and leave the default options.
+
+
+
+
+Press Confirm to move to the next page.
+
+
+NOTE: You can leave the default stackup as they already use the JLC7628 as the default, but JLCPCB may change this in the future)
+Upload both the BOM and CPL as shown in the photo to this new page.
+
+
+
+After hitting process BOM & CPL you will get into the list of all the components needed for the build, it is all pre-configured by us, so you will need to hit NEXT.
+
+Once you have confirmed the parts you will have to select the Product description:
+
+
+
+and you're done, you can finish the order.
+
+Our advice is to use IOSS Fedex International Priority, you will already have paid the customs fees and there will be no unpleasant surprises at the customs office.
+
+NOTE: if some components are out of stock JLCPCB will tell you that a component is missing,this should never happen with our PCB, so contact us by email or Discord.
+
+NOTE:It should cost around 110e for two pieces(shipping included), if you get a much lower price check if you have done everything correctly.
