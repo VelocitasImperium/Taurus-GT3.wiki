@@ -110,6 +110,9 @@ After hitting process BOM & CPL you will get into the list of all the components
 
 Once you have confirmed the parts you will have to select the Product description:
 ![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guidePcb4.png)
+
+<br>
+
 and you're done, you can finish the order.
 
 Our advice is to use IOSS Fedex International Priority, you will already have paid the customs fees and there will be no unpleasant surprises at the customs office.
