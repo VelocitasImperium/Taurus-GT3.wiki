@@ -247,6 +247,9 @@ In this part we will need this parts:
 </table>
 In this section we're going to suggest that you use our connector pinout, we prefer to have the data lines in the furthest position from each other, also following this pinout will ensure compatibility with our past and future steering wheels.
 
+
+
 ![](https://github.com/VelocitasImperium/Taurus-GT3/blob/main/images/Wiki/TaurusGt3-guideUSB1.png)
 
-<i><b>NOTE</b>: You can use your own pinout, just make sure that the USB standard is respected at the end of the USB A connector (you can check this by checking the continuity from the USB A male connector to the one on the PCB).</i>
+
+<p style="line-height: 115%; text-align: right; margin-right: -0.01cm; margin-top: 0cm; margin-bottom: 0cm; background: transparent; font-style: italic;">NOTE: You can use your own pinout, just make sure that the USB standard is respected at the end of the USB A connector (you can check this by checking the continuity from the USB A male connector to the one on the PCB).</p>
