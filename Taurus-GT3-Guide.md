@@ -6,7 +6,7 @@
 <b>Copyright by VELOCITAS IMPERIUM - All rights reserved
 Files are intended only for personal use, not commercial or for resale</b>
 <b> Contents</b> 
-* 1 [Introduction](https://github.com/VelocitasImperium/Taurus-GT3/wiki/Introduction)
+* 1 [[Introduction]]
 * 2 Safety Notes
 * 3 BOM and ordering parts
 * 4 Preparing 3D Printed Parts
