@@ -40,9 +40,9 @@ With any DIY project we must ensure we are safe at all times to avoid any potent
 * [Alcantara Wrap](#32-alcantara-wrap)
 * [Carbon Fiber/CNC](#33-carbon-fibercnc)
 * [PCB Order](#34-pcb-order)
-
 <br>
-The BOM is available [here](https://docs.google.com/spreadsheets/d/1FHKVDJvTqiSSPm0fXGAgw0jcgytXlTn-GmOWtaGsIfA/edit?usp=sharing) and you can make your own copy to tick off parts as you go. 
+<br>
+The BOM is available here https://docs.google.com/spreadsheets/d/1FHKVDJvTqiSSPm0fXGAgw0jcgytXlTn-GmOWtaGsIfA/ and you can make your own copy to tick off parts as you go. 
 It’s a good idea to order everything before starting so that you don’t miss anything or end up with incorrect parts. The BOM also contains some useful tips on what parts to order and recommendations, as well as some recommended tools for the job! We have intentionally left some flexibility with the parts (eg: switches from either AliExpress or Mouser) so you can make the decision on how much you’d like to spend. In general, the extra money does reflect extra quality but if you think you can get a great deal somewhere else, go for it! That’s the benefit of DIY 🙂 *Velocitas Imperium are not endorsing any of these parts, just making helpful suggestions if you are struggling to source the parts yourself*
 
 We will now cover some specifics for ordering certain items, such as the Graphics/Adhesives, Alcantara wrap, Carbon Fiber CNC, and the PCB.
@@ -75,7 +75,9 @@ You do not necessarily need to order carbon fiber as all the parts *can* be 3D p
 
 There are 4 files you need to provide to your chosen Carbon Fiber CNC manufacturer which are found in the CNC>CF files on the drive. 
 Specify the following: 
+<br>
 Twill Matte Carbon Fiber
+<br>
 1x Front Plate 4mm
 1x Rear Plate 3mm
 2x Shifter Paddles 4mm
