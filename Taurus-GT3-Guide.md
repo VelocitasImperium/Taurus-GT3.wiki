@@ -79,8 +79,11 @@ Specify the following:
 Twill Matte Carbon Fiber
 <br>
 1x Front Plate 4mm
+<br>
 1x Rear Plate 3mm
+<br>
 2x Shifter Paddles 4mm
+<br>
 2x Clutch Paddles 4mm
 
 As mentioned earlier we use Michelle from SZGDCTech ([michelle@szgdctech.com](mailto:michelle@szgdctech.com)) for our parts and have found her reliable and good quality.
@@ -297,7 +300,6 @@ Before finalizing the assembly we want to make sure the buttons work, so we will
 
 ## 7.1 Flashing bootloader - Arduino IDE
 
-For the sake of simplicity, I'll color code in green when I'm talking about your programmer, aka the Arduino board (like pro micro or nano), and in yellow when I'm talking about the <mark>Taurus</mark> PCB.
 
 Flashing the bootloader is mandatory as they come without one, unlike the regular boards you can buy online.
 You will need another Arduino for this process (or you can use whatever tools you like, but they are not covered in this guide, I use another Arduino as it's pretty common to have a spare), atmega328p(nano) or 32u4(micro) based boards are the same, you can follow the official guide on the Arduino website or you can read on below, but this is just a summary of the Arduino guide.
